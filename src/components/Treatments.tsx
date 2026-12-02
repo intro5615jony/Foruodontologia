@@ -107,9 +107,6 @@ export const Treatments: React.FC<TreatmentsProps> = ({
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-16">
           <div>
-            <span className="text-xs font-semibold tracking-[0.25em] text-[#B88A5A] uppercase block mb-3">
-              Tratamentos
-            </span>
             <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-[#3B332D] font-normal leading-[1.18] tracking-tight">
               Cuidado Completo e Integrado
             </h2>

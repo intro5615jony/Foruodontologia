@@ -41,9 +41,6 @@ export const WhyForU: React.FC<WhyForUProps> = () => {
             <div className="max-w-xl lg:max-w-[540px]">
               {/* Section Header */}
               <div className="mb-8 sm:mb-10">
-                <span className="text-xs font-semibold tracking-[0.25em] text-[#D4B88A] uppercase block mb-3">
-                  Diferenciais
-                </span>
                 <h2 className="font-heading text-3xl sm:text-4xl lg:text-[2.75rem] text-[#F7F4EF] font-normal leading-[1.18] tracking-tight mb-4 sm:mb-5">
                   Por que escolher a For U?
                 </h2>

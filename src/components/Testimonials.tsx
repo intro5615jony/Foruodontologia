@@ -13,9 +13,6 @@ export const Testimonials: React.FC = () => {
         {/* 1. Section Header & Google Rating Highlight */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8 mb-10 sm:mb-20">
           <div className="max-w-2xl">
-            <span className="text-xs font-semibold tracking-[0.22em] sm:tracking-[0.25em] text-[#B88A5A] uppercase block mb-2.5 sm:mb-3">
-              Experiências na For U
-            </span>
             <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl text-[#3B332D] font-normal leading-[1.2] sm:leading-[1.18] tracking-tight mb-3 sm:mb-4">
               A experiência de quem já passou pela For U.
             </h2>

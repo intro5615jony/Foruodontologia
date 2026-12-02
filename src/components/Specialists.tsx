@@ -74,9 +74,6 @@ export const Specialists: React.FC<SpecialistsProps> = ({ onSelectDoctor }) => {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20 sm:mb-28 lg:mb-36">
-          <span className="text-xs font-semibold tracking-[0.25em] text-[#B88A5A] uppercase block mb-3">
-            Corpo Clínico
-          </span>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl text-[#3B332D] font-normal leading-[1.18] tracking-tight mb-4 sm:mb-6">
             Conheça as Especialistas
           </h2>

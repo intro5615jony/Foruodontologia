@@ -29,10 +29,16 @@ const ADVANCED_TECH_SLIDES = [
     objectPosition: 'object-[center_45%]',
   },
   {
-    id: 'tech-1',
-    image: '/assets/clinic/tecnologia-1.jpg',
-    alt: 'Scanner intraoral 3D digital para escaneamento e diagnóstico de alta precisão',
-    objectPosition: 'object-[center_35%]',
+    id: 'tech-itero-frontal',
+    image: '/assets/clinic/tecnologia-itero-frontal.jpg',
+    alt: 'Scanner intraoral iTero Element exibindo modelo 3D da arcada dentária',
+    objectPosition: 'object-[center_40%]',
+  },
+  {
+    id: 'tech-itero-arcadas',
+    image: '/assets/clinic/tecnologia-itero-arcadas.jpg',
+    alt: 'Scanner intraoral iTero Element exibindo as arcadas superior e inferior em 3D',
+    objectPosition: 'object-[center_40%]',
   },
   {
     id: 'tech-3',

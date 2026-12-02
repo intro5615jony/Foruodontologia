@@ -524,7 +524,7 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Reabilitação',
     shortDescription: 'Procedimento para substituição de dentes ausentes, restabelecendo a função mastigatória e o equilíbrio bucal.',
     fullDescription: 'Avaliação e colocação de implantes dentários para repor elementos perdidos, restaurando mastigação e suporte com planejamento individualizado.',
-    image: '/assets/treatments/implantes.jpg',
+    image: '/assets/treatments/protese-dentaria.jpg',
     benefits: [
       'Recuperação da capacidade mastigatória',
       'Planejamento clínico cuidadoso',
@@ -604,7 +604,7 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Prótese',
     shortDescription: 'Restauração protética fixa ou removível para devolver equilíbrio, função e harmonia aos dentes.',
     fullDescription: 'Confecção e adaptação de próteses unitárias, parciais ou totais, indicadas para a reposição de perdas dentárias com foco em estabilidade e conforto.',
-    image: '/assets/treatments/protese-dentaria.jpg',
+    image: '/assets/treatments/implantes.jpg',
     objectPosition: '50% 45%',
     modalObjectPosition: '50% 45%',
     benefits: [

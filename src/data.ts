@@ -506,8 +506,8 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Harmonização',
     shortDescription: 'Procedimentos para equilíbrio e proporcionalidade entre o sorriso e os contornos faciais.',
     fullDescription: 'Avaliação das proporções faciais e procedimentos clínicos integrados ao sorriso, incluindo a aplicação de toxina botulínica, para promoção de harmonia e bem-estar.',
-    image: '/assets/treatments/harmonizacao-real.jpg',
-    objectPosition: '50% 45%',
+    image: '/assets/treatments/harmonizacao-bandejas.jpg',
+    objectPosition: 'center',
     modalObjectPosition: 'center center',
     modalObjectFit: 'contain',
     benefits: [

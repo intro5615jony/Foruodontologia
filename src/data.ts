@@ -657,7 +657,7 @@ export const CLINIC_SPACE_PHOTOS: ClinicSpacePhoto[] = [
     id: 'clinic-02',
     title: 'Tecnologia Avançada',
     description: 'Equipamentos e tecnologias que proporcionam mais precisão, segurança e conforto em cada atendimento.',
-    image: '/assets/clinic/tecnologia-1.jpg',
+    image: '/assets/clinic/tecnologia-itero-frontal.jpg',
     aspect: 'secondary',
   },
   {

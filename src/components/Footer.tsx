@@ -57,13 +57,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking }) => {
             </div>
 
             <p className="text-xs sm:text-sm text-[#E9DFCF]/80 font-light leading-relaxed max-w-sm">
-              Odontologia feita com precisão. Cuidado feito para você. Um espaço acolhedor com especialidades integradas para a sua saúde e harmonia do sorriso.
+              Odontologia feita com precisão. Cuidado feito para você. Uma clínica acolhedora com especialidades integradas para a sua saúde e harmonia do sorriso.
             </p>
 
             {/* Endereço Atualizado */}
             <div className="text-xs text-[#E9DFCF]/80 font-light space-y-0.5">
-              <p className="font-medium text-[#F7F4EF]">Rua Barão do Triunfo, 88 — Sala/Conjunto 406</p>
-              <p>Próximo ao Brooklin — São Paulo/SP</p>
+              <p className="font-medium text-[#F7F4EF]">Rua Barão do Triunfo, 88 — Sala 406</p>
+              <p>Brooklin — São Paulo/SP</p>
               <p className="text-[11px] text-[#E9DFCF]/60">CEP 04602-000</p>
             </div>
           </div>

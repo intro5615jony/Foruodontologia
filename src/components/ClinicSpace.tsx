@@ -139,7 +139,7 @@ export const ClinicSpace: React.FC = () => {
             Uma clínica pensada para você e sua família.
           </h2>
           <p className="text-[#3B332D]/80 text-sm sm:text-base lg:text-lg font-light leading-relaxed">
-            Ambientes planejados com iluminação suave e acolhimento em cada detalhe, em localização de fácil acesso, próximo ao Brooklin.
+            Ambientes planejados com iluminação suave e acolhimento em cada detalhe, localizado na zona sul de São Paulo, no Brooklin, próximo à estação Brooklin do metrô.
           </p>
         </div>
 

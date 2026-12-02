@@ -66,9 +66,6 @@ export const WhyForU: React.FC<WhyForUProps> = () => {
                       <h3 className="font-heading text-base sm:text-lg text-[#F7F4EF] font-medium tracking-tight group-hover:text-[#D4B88A] transition-colors">
                         {item.title}
                       </h3>
-                      <p className="text-xs sm:text-[13px] text-[#E9DFCF]/80 font-light leading-relaxed">
-                        {item.description}
-                      </p>
                     </div>
                   </div>
                 ))}

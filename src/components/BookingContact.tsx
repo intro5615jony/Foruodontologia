@@ -160,9 +160,6 @@ export const BookingContact: React.FC<BookingContactProps> = ({
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-20">
-          <span className="text-xs font-semibold tracking-[0.22em] sm:tracking-[0.25em] text-[#B88A5A] uppercase block mb-2.5 sm:mb-3">
-            Agendamento & Contato
-          </span>
           <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl text-[#3B332D] font-normal leading-[1.2] sm:leading-[1.18] tracking-tight mb-3.5 sm:mb-6">
             Inicie o Cuidado com o Seu Sorriso
           </h2>
@@ -487,7 +484,7 @@ export const BookingContact: React.FC<BookingContactProps> = ({
                   Visite a For U
                 </h3>
                 <p className="text-sm text-[#3B332D]/80 font-light leading-relaxed">
-                  Localizada em um ponto de fácil acesso, próximo ao Brooklin, em São Paulo, com ambiente acolhedor e infraestrutura moderna para o seu conforto.
+                  Localizada no Brooklin, na zona sul de São Paulo, em um ponto de fácil acesso à estação Brooklin do metrô.
                 </p>
               </div>
 
@@ -497,8 +494,8 @@ export const BookingContact: React.FC<BookingContactProps> = ({
                   <div>
                     <strong className="block font-medium text-[#3B332D] mb-0.5">Endereço</strong>
                     <span className="block font-medium text-[#3B332D]">Rua Barão do Triunfo, 88</span>
-                    <span className="block">Sala/Conjunto 406</span>
-                    <span className="block">Próximo ao Brooklin — São Paulo/SP</span>
+                    <span className="block">Sala 406</span>
+                    <span className="block">Brooklin — São Paulo/SP</span>
                     <span className="block text-[11px] text-[#3B332D]/60 mt-0.5 font-mono">
                       CEP 04602-000
                     </span>
@@ -519,7 +516,7 @@ export const BookingContact: React.FC<BookingContactProps> = ({
                   <div>
                     <strong className="block font-medium text-[#3B332D] mb-0.5">Estacionamento & Acesso</strong>
                     <span className="text-xs text-[#3B332D]/75 leading-relaxed block">
-                      Estacionamento com manobrista no local, acessibilidade completa e portaria com controle de acesso.
+                      Estacionamento privado no local com acessibilidade completa e portaria com controle de acesso.
                     </span>
                   </div>
                 </div>

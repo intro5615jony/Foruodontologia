@@ -21,7 +21,7 @@ export const CLINIC_INFO = {
     city: 'São Paulo',
     state: 'SP',
     cep: '04602-000',
-    fullFormatted: 'Rua Barão do Triunfo, 88 — Sala/Conjunto 406, Brooklin — São Paulo/SP',
+    fullFormatted: 'Rua Barão do Triunfo, 88 — Sala 406, Brooklin — São Paulo/SP',
     mapsUrl: 'https://maps.google.com/?q=Rua+Bar%C3%A3o+do+Triunfo,+88,+sala+406+-+Brooklin,+S%C3%A3o+Paulo+-+SP,+04602-000',
     wazeUrl: 'https://waze.com/ul?q=Rua%20Bar%C3%A3o%20do%20Triunfo,%2088,%20Brooklin,%20S%C3%A3o%20Paulo%20-%20SP&navigate=yes',
   },
@@ -649,7 +649,7 @@ export const CLINIC_SPACE_PHOTOS: ClinicSpacePhoto[] = [
   {
     id: 'clinic-01',
     title: 'Sala de Espera',
-    description: 'Um ambiente acolhedor e confortável, pensado para receber você e sua família com carinho e tranquilidade.',
+    description: 'Uma clínica acolhedora e confortável, pensada para receber você e sua família com carinho e tranquilidade.',
     image: '/assets/clinic/sala-espera-1.png',
     aspect: 'large',
   },

@@ -34,14 +34,9 @@ export const CareTransition: React.FC<CareTransitionProps> = ({ onOpenBooking })
         </span>
 
         {/* Mensagem Principal */}
-        <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#F7F4EF] font-normal leading-[1.2] sm:leading-[1.18] tracking-tight mb-5 sm:mb-8 max-w-3xl mx-auto">
+        <h2 className="font-heading text-2xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#F7F4EF] font-normal leading-[1.2] sm:leading-[1.18] tracking-tight mb-8 sm:mb-12 max-w-3xl mx-auto">
           Seu sorriso merece um cuidado pensado por inteiro.
         </h2>
-
-        {/* Mensagem Complementar */}
-        <p className="text-sm sm:text-lg md:text-xl text-[#F7F4EF]/90 font-light leading-relaxed max-w-2xl mx-auto mb-8 sm:mb-12">
-          Na For U, diferentes especialidades se encontram para oferecer um cuidado próximo, integrado e pensado para você.
-        </p>
 
         {/* CTA Principal Único */}
         <div>

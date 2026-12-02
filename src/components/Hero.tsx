@@ -53,7 +53,7 @@ export const Hero: React.FC<HeroProps> = () => {
 
             {/* Descrição Institucional */}
             <p className="text-[#5C5248] text-sm sm:text-base lg:text-[17px] font-light leading-relaxed max-w-xl">
-              Um espaço pensado para o seu bem-estar, onde a união de especialistas dedicadas transforma cada consulta em uma experiência acolhedora e segura.
+              Uma clínica pensada para o seu bem-estar, onde a união de especialistas dedicadas transforma cada consulta em uma experiência acolhedora e segura.
             </p>
 
           </div>

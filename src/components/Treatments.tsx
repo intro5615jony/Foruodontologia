@@ -250,21 +250,6 @@ export const Treatments: React.FC<TreatmentsProps> = ({
                 >
                   {treatment.title}
                 </h3>
-
-                {/* 4. RESUMO DO TRATAMENTO (Visualmente secundária, legível) */}
-                <p className="text-sm text-[#3B332D]/75 font-light leading-relaxed mb-3 sm:mb-4">
-                  {treatment.shortDescription}
-                </p>
-
-                {/* 5. INDICAÇÕES OU BENEFÍCIOS PRINCIPAIS */}
-                {((treatment.indications && treatment.indications.length > 0) || (treatment.benefits && treatment.benefits.length > 0)) && (
-                  <div className="mb-4 text-xs text-[#3B332D]/70 font-light">
-                    <span className="font-medium text-[#3B332D]/85">Indicações: </span>
-                    <span>
-                      {(treatment.indications || treatment.benefits).slice(0, 2).join(' • ')}
-                    </span>
-                  </div>
-                )}
               </div>
 
               {/* 6. AÇÕES: Saber mais / Agendar */}

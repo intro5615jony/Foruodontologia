@@ -62,7 +62,7 @@ export const CLINIC_INFO = {
   epao: '',
   cnes: '',
   cnpj: '',
-  googleReviewsUrl: 'https://www.google.com/maps/place/Foru+Odontologia/@-23.6271169,-46.6855009,17z/data=!4m8!3m7!1s0x94ce5a7eba27a4b3:0xeb0940962b2cf713!8m2!3d-23.6271169!4d-46.6855009!9m1!1b1',
+  googleReviewsUrl: 'https://www.google.com/search?q=For+U+Odontologia#lrd=0x94ce5a7eba27a4b3:0xeb0940962b2cf713,1,,,,',
 };
 
 // 01.1 & 01.2 — Centralização das Mensagens e URLs de WhatsApp da For U Odontologia Especializada

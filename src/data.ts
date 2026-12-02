@@ -589,7 +589,7 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Prevenção',
     shortDescription: 'Consultas periódicas de profilaxia, remoção de tártaro e orientação para manutenção da saúde bucal.',
     fullDescription: 'Acompanhamento preventivo com exame clínico criterioso, limpeza profissional e orientações de higiene bucal para evitar cáries e doenças gengivais.',
-    image: '/assets/treatments/prevencao.jpg',
+    image: '/assets/treatments/prevencao-bandeja.jpg',
     benefits: [
       'Limpeza e profilaxia profissional',
       'Diagnóstico precoce de alterações bucais',

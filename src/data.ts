@@ -425,7 +425,7 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Clínica Geral',
     shortDescription: 'Atendimento primário, restaurações, diagnóstico e direcionamento para tratamentos específicos.',
     fullDescription: 'Exames de rotina, restaurações estéticas e cuidados essenciais para manter a integridade bucal e a mastigação em dia.',
-    image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=85',
+    image: '/assets/treatments/clinica-geral-real.jpg',
     benefits: [
       'Exame clínico completo',
       'Restaurações e cuidados funcionais',

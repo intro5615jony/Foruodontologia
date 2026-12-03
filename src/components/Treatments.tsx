@@ -18,6 +18,16 @@ export const Treatments: React.FC<TreatmentsProps> = ({
   const [modalTreatment, setModalTreatment] = useState<TreatmentItem | null>(null);
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
   const [isMobileCategoryOpen, setIsMobileCategoryOpen] = useState(false);
+  // Toque (celular): 1º toque mostra "Agendar" na foto, 2º toque agenda
+  const [revealedId, setRevealedId] = useState<string | null>(null);
+  const handlePhotoClick = (treatment: TreatmentItem) => {
+    const canHover = typeof window !== 'undefined' && window.matchMedia?.('(hover: hover)').matches;
+    if (canHover || revealedId === treatment.id) {
+      onOpenBooking(treatment.title);
+    } else {
+      setRevealedId(treatment.id);
+    }
+  };
   const dropdownRef = useRef<HTMLDivElement | null>(null);
 
   const categories: { id: TreatmentCategory; label: string }[] = [
@@ -220,9 +230,13 @@ export const Treatments: React.FC<TreatmentsProps> = ({
                 }`}
               >
               <div>
-                {/* 1. FOTOGRAFIA (Protagonista visual, proporção consistente aspect-[4/3], cantos discretos) */}
-                <div
-                  className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#E9DFCF] border border-[#E9DFCF]/80 mb-4 sm:mb-6"
+                {/* 1. FOTOGRAFIA com botão Agendar (aparece ao passar o mouse ou ao tocar) */}
+                <button
+                  type="button"
+                  onClick={() => handlePhotoClick(treatment)}
+                  onMouseLeave={() => setRevealedId((id) => (id === treatment.id ? null : id))}
+                  aria-label={`Agendar consulta para ${treatment.title}`}
+                  className="relative block aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#E9DFCF] border border-[#E9DFCF]/80 mb-4 sm:mb-6 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B88A5A]"
                 >
                   <img
                     src={treatment.image}
@@ -231,8 +245,16 @@ export const Treatments: React.FC<TreatmentsProps> = ({
                     className="w-full h-full object-cover brightness-[0.98] contrast-[1.02] saturate-[0.96] transition-transform duration-700 ease-out group-hover:scale-103"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-[#3B332D]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none rounded-xl" />
-                </div>
+                  <span
+                    className={`absolute inset-0 flex items-end justify-center pb-6 sm:pb-8 bg-gradient-to-t from-[#3B332D]/60 via-[#B88A5A]/25 to-transparent transition-opacity duration-300 rounded-xl ${
+                      revealedId === treatment.id ? 'opacity-100' : 'opacity-0 group-hover:opacity-100 group-focus-within:opacity-100'
+                    }`}
+                  >
+                    <span className="text-[#F7F4EF] text-base sm:text-lg font-semibold uppercase tracking-[0.2em] drop-shadow-md">
+                      Agendar
+                    </span>
+                  </span>
+                </button>
 
                 {/* 2. PEQUENA CATEGORIA (Discreta, em dourado/caramelo) */}
                 <div className="mb-2">
@@ -249,17 +271,6 @@ export const Treatments: React.FC<TreatmentsProps> = ({
                 </h3>
               </div>
 
-              {/* 6. AÇÕES: Saber mais / Agendar */}
-              <div className="mt-auto flex items-center justify-end border-t border-[#E9DFCF]/60 pt-3">
-                <button
-                  type="button"
-                  onClick={() => onOpenBooking(treatment.title)}
-                  className="text-xs uppercase tracking-wider text-[#3B332D]/85 hover:text-[#B88A5A] font-medium py-1.5 px-3 rounded-lg hover:bg-[#E9DFCF]/50 transition-colors min-h-[44px] flex items-center cursor-pointer"
-                  aria-label={`Agendar consulta para ${treatment.title}`}
-                >
-                  Agendar
-                </button>
-              </div>
             </article>
           );
         })}

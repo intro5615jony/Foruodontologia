@@ -455,7 +455,8 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'ATM',
     shortDescription: 'Avaliação e tratamento de alterações na articulação da mandíbula e na musculatura da mastigação.',
     fullDescription: 'Diagnóstico de queixas como dores na face, estalos ao abrir a boca, dificuldade de mastigação e apertamento dental, com plano de tratamento individualizado.',
-    image: '/assets/clinica/consultorio-02.webp',
+    image: '/assets/treatments/atm-dor-mandibula.jpg',
+    objectPosition: '42% 40%',
     benefits: [
       'Avaliação da articulação e da musculatura',
       'Plano de tratamento individualizado',

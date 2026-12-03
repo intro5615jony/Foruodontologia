@@ -439,7 +439,7 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Cirurgia',
     shortDescription: 'Procedimentos cirúrgicos odontológicos realizados com planejamento e cuidado em cada etapa.',
     fullDescription: 'Avaliação clínica e radiográfica para indicação e realização de procedimentos cirúrgicos, como extrações, com orientações completas antes e depois do atendimento.',
-    image: '/assets/treatments/cirurgia.jpg',
+    image: '/assets/treatments/cirurgia-panoramica-siso.jpg',
     benefits: [
       'Avaliação e planejamento individualizados',
       'Orientações pré e pós-operatórias',

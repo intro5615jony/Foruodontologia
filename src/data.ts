@@ -539,8 +539,8 @@ export const TREATMENTS: TreatmentItem[] = [
     highlightTag: 'Infantil',
     shortDescription: 'Atendimento odontológico voltado a bebês, crianças e adolescentes com abordagem gentil e educativa.',
     fullDescription: 'Cuidado com a saúde bucal infantil desde os primeiros dentes, acompanhamento do desenvolvimento das arcadas e incentivo a hábitos saudáveis em ambiente tranquilo.',
-    image: '/assets/treatments/odontopediatria-cantinho.jpg',
-    objectPosition: '50% 60%',
+    image: '/assets/treatments/odontopediatria-dra-fabi.jpg',
+    objectPosition: '50% 40%',
     benefits: [
       'Abordagem gentil e acolhedora',
       'Acompanhamento da dentição decídua e mista',

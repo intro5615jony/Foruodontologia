@@ -210,7 +210,7 @@ export const ClinicSpace: React.FC = () => {
                   Tecnologia Avançada
                 </h4>
                 <p className="text-[11px] text-[#E9DFCF]/80 font-light">
-                  Mais precisão, segurança e conforto em cada atendimento.
+                  Mais precisão e segurança em cada atendimento.
                 </p>
               </div>
             </div>

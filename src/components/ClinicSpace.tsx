@@ -241,7 +241,7 @@ export const ClinicSpace: React.FC = () => {
                   Consultório Odontológico
                 </h4>
                 <p className="text-[11px] text-[#E9DFCF]/80 font-light">
-                  Estrutura acolhedora pensada para o seu bem-estar e conforto.
+                  Estrutura pensada no seu bem-estar e conforto.
                 </p>
               </div>
             </div>
